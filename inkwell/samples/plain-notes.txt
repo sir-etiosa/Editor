@@ -1,0 +1,4 @@
+Plain text sample
+
+Each blank line starts a new paragraph.
+Single line breaks are kept.
