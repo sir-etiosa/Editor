@@ -9,3 +9,5 @@ data/
 *.db
 *.db-*
 .claude
+./docs/AI_WORKFLOW.md
+./docs/WALKTHROUGH_SCRIPT.md
