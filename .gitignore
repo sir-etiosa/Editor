@@ -4,3 +4,8 @@ node_modules/
 dist/
 build/
 *.log
+client/dist/
+data/
+*.db
+*.db-*
+.claude
