@@ -1,18 +1,10 @@
 # Submission contents
 
-## Links
-
-- **Live product:** https://inkwell-lxca.onrender.com (free Render instance: the first load after idle can take about a minute)
-- **Walkthrough video:** https://drive.google.com/file/d/1-QLAgDglflZ4RiP_lnrqzsMObBWquBid/view?usp=sharing
-- **Source code (GitHub):** https://github.com/sir-etiosa/Editor
-- **Test accounts:** `alice@example.com`, `bob@example.com`, `carol@example.com`, password `password123` (details below)
-
-## What's included
-
 | Item | Location |
 | --- | --- |
-| Live product URL | [`LIVE_URL.txt`](LIVE_URL.txt) |
-| Walkthrough video URL | [`VIDEO_URL.txt`](VIDEO_URL.txt) |
+| Live product URL | https://inkwell-lxca.onrender.com/ 
+| Walkthrough video URL | https://drive.google.com/file/d/1-QLAgDglflZ4RiP_lnrqzsMObBWquBid/view?usp=sharing
+| GitHub URL | https://github.com/sir-etiosa/Editor.git
 | Setup and run instructions | [`README.md`](README.md) |
 | Architecture note | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) |
 | AI workflow note | [`docs/AI_WORKFLOW.md`](docs/AI_WORKFLOW.md) |

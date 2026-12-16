@@ -2,8 +2,7 @@
 
 Inkwell is a focused slice of a Google-Docs-style product: create and format documents in the browser, import files as new documents, and share documents with other users as viewers or editors. Everything is persisted in SQLite.
 
-- **Live demo:** https://inkwell-lxca.onrender.com (may take about a minute to wake up)
-- **Walkthrough video:** https://drive.google.com/file/d/1-QLAgDglflZ4RiP_lnrqzsMObBWquBid/view?usp=sharing
+- **Live demo:** see [`LIVE_URL.txt`](LIVE_URL.txt)
 - **Architecture note:** [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
 - **AI workflow note:** [`docs/AI_WORKFLOW.md`](docs/AI_WORKFLOW.md)
 - **Screenshots:** [`docs/screenshots/`](docs/screenshots)
